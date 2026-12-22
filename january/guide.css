@@ -292,10 +292,107 @@ footer .e{font-size:12px;opacity:.7;margin-top:2px;}
   .info{grid-template-columns:repeat(4,1fr);}
 }
 
-/* 후킹 카드: 필수 문구 + 핵심 USP 한마디 */
-.hook .next{background:var(--paper);border-radius:10px;padding:10px 12px;margin-top:12px;font-size:14.5px;line-height:1.55;font-weight:600;}
-.hook .next span{display:block;font-size:11.5px;font-weight:800;margin-bottom:2px;}
+/* ---------- 1월 가독성 · 모바일 조정 ---------- */
+:root{--sub:#4B5466;--ivory-deep:#6B572A;--coral-deep:#A8423B;}
+body{font-size:16px;line-height:1.65;}
+section{padding:38px 0 6px;scroll-margin-top:62px;}
+.sec-tag{font-size:13px;}
+.sec-title{font-size:22px;}
+.muted,.small{font-size:14px;}
+.hero p{font-size:15px;opacity:1;}
+.hero .week{font-size:13px;}
+.nav a{font-size:15px;min-height:44px;display:flex;align-items:center;padding:0 14px;}
+.nav .wrap{padding-top:5px;padding-bottom:5px;padding-right:32px;
+  -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);
+  mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);}
+
+/* 요약 */
+.glance h2{font-size:18px;}
+.glance b{font-size:16.5px;}
+.glance span{font-size:14.5px;}
+
+/* 후킹 카드: 필수 문구 + 핵심 메시지 한마디 */
+.hook .who{font-size:14px;}
+.hook .line{font-size:19px;}
+.hook.key .line{font-size:26px;}
+.hook.key .sub{font-size:16px;opacity:1;}
+.hook-and{font-size:14.5px;margin:6px 0 12px;}
+.hook .next{background:var(--paper);border-radius:10px;padding:12px;margin-top:12px;font-size:15.5px;line-height:1.6;font-weight:500;}
+.hook .next span{display:block;font-size:13px;font-weight:800;margin-bottom:2px;}
 .hook .next em{font-style:normal;font-weight:800;}
 .hook.reset .next span,.hook.reset .next em{color:var(--ivory-deep);}
 .hook.point .next span,.hook.point .next em{color:var(--coral-deep);}
-.hook.key .line{font-size:25px;}
+
+/* 촬영: 라벨을 위로 올려 본문 폭을 넓게 */
+.flow > li{display:block;padding:14px 0;}
+.flow .t{display:inline-block;font-size:13px;background:var(--blue-soft);border-radius:6px;padding:3px 9px;margin-bottom:6px;}
+.flow li.req .t{background:var(--coral-soft);}
+.flow .d{display:block;font-size:16px;}
+.flow .d small{font-size:14.5px;}
+.flow .cuts{list-style:none;margin:10px 0 0;padding:0;counter-reset:c;}
+.flow .cuts li{display:block;counter-increment:c;position:relative;padding:0 0 12px 36px;border:none;font-weight:600;line-height:1.55;}
+.flow .cuts li:last-child{padding-bottom:0;}
+.flow .cuts li::before{content:counter(c);position:absolute;left:0;top:0;width:25px;height:25px;border-radius:50%;background:var(--coral-deep);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;}
+.flow .cuts li:not(:last-child)::after{content:"";position:absolute;left:12px;top:28px;bottom:3px;width:2px;background:var(--coral-line);}
+.flow .cuts small{font-weight:500;}
+.flow .cuts .r{color:var(--ivory-deep);}
+.flow .cuts .p{color:var(--coral-deep);}
+
+/* 사용법 · 포인트 */
+.steps li{font-size:16px;padding:8px 0;}
+.steps li::before{width:26px;height:26px;font-size:13px;}
+.note{font-size:15px;}
+.note li{margin:6px 0;}
+.sku-tabs button{font-size:15.5px;min-height:48px;}
+.point-list li{padding:15px 0;}
+.point-list b{font-size:17px;}
+.point-list span{font-size:15px;}
+
+/* 복사 */
+.copy-row .v{font-size:15px;}
+.copy-btn{font-size:14px;min-height:44px;padding:8px 14px;}
+.kw-all b{font-size:15px;}
+.kw-all .copy-row{display:block;padding:12px;}
+.kw-all .copy-row .v{display:block;line-height:1.75;overflow-wrap:break-word;}
+.kw-all .copy-btn{width:100%;margin-top:10px;}
+
+.copy-row .v i{font-style:normal;white-space:nowrap;}
+
+/* 체크리스트 */
+.check,.check:first-child{padding:0;align-items:center;}
+.check input{width:24px;height:24px;margin:0;}
+.check label{font-size:16px;flex:1;padding:13px 0;line-height:1.5;}
+.progress{font-size:14px;}
+
+/* 진행 · 정산 */
+.info dt{font-size:13px;}
+.info dd{font-size:16px;}
+.proc li{font-size:16px;}
+.warn{font-size:15px;}
+
+/* 제품 정보 */
+.mini .c{font-size:13px;}
+.mini h3{font-size:16px;}
+.mini p{font-size:14px;}
+.acc summary{font-size:16px;min-height:56px;}
+.acc .inner{font-size:15px;padding-top:14px;}
+.acc h5{font-size:15px;}
+.acc li{margin:7px 0;}
+.tags{font-size:14px;}
+.acc .inner .tags{margin-top:0;}
+.kv{font-size:15px;}
+.kv > div{display:block;padding:12px 0;}
+.kv dt{width:auto;font-size:14px;color:var(--blue-deep);margin-bottom:3px;}
+.kv .chips{display:flex;flex-wrap:wrap;gap:6px;border:none;padding:0;margin:4px 0 8px;}
+.kv .chips span{font-size:14px;}
+.brand .quote,.brand .desc{font-size:15px;}
+.trio span{font-size:13px;}
+footer{padding-bottom:calc(32px + env(safe-area-inset-bottom));}
+footer .e{font-size:13px;}
+
+@media(max-width:350px){
+  .wrap{padding-left:12px;padding-right:12px;}
+  .hero h1{font-size:23px;}
+  .hook.key .line{font-size:23px;}
+  .trio b{font-size:13.5px;}
+}
